@@ -1,8 +1,6 @@
 # Cahier des charges pour la création de statCLI
 ## Présentation du client :
 Le client du projet est **Madame  Van den Schrieck**, professeur de DEVII à l'EPHEC.
-Le client semble très a l'aise avec le domaine de développement étant donnée sa longue experience dans le domaine (plus de **10 ans**).
-Sa faculté d'élocution, et les termes technique laisse penser que ce client sait de quoi l'on parle et sait exactement ce dont elle aura besoin. 
 
 ## Présentation du projet :
 Le projet consiste à réaliser un logiciel de monitoring qui permettra de suivre les stats d'une machine. (CPU, CPU load, RAM, OS, network stats, ...) depuis un, et un seul endroit.
